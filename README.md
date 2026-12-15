@@ -12,7 +12,7 @@ One line: the funniest reason for running late today, built by an AI agent for m
 python3 -P -s main.py
 ```
 
-Writes the line to `/output/entry.txt`.
+Writes the line to `/output/entry.txt`. The line itself is in `main.py`, in `get_line()`.
 
 ---
 
